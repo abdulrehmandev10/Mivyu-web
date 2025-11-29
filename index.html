@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyVyu - Welcome</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Splash Screen -->
+    <div id="splash-screen" class="splash-screen">
+        <div class="splash-content">
+            <div class="logo-container">
+                <div class="logo-circle">
+                    <span class="logo-text">MV</span>
+                </div>
+            </div>
+            <h1 class="brand-name">MyVyu</h1>
+            <div class="loading-spinner"></div>
+        </div>
+    </div>
+
+    <!-- Onboarding Container -->
+    <div id="onboarding-container" class="onboarding-container hidden">
+        <!-- Progress Indicator -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
+
+        <!-- Onboarding Steps -->
+        <div class="onboarding-steps" id="onboarding-steps">
+            <!-- Step 1 -->
+            <div class="step active" data-step="1">
+                <div class="step-content">
+                    <div class="step-icon">🚀</div>
+                    <h2>Welcome to MyVyu</h2>
+                    <p>Experience a new way to connect and share with the world. Get started with just a few simple steps.</p>
+                </div>
+                <div class="step-navigation">
+                    <button class="btn btn-primary" onclick="nextStep()">Get Started</button>
+                </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="step" data-step="2">
+                <div class="step-content">
+                    <div class="step-icon">✨</div>
+                    <h2>Discover Amazing Features</h2>
+                    <p>Explore powerful tools designed to enhance your experience. Everything you need is at your fingertips.</p>
+                </div>
+                <div class="step-navigation">
+                    <button class="btn btn-secondary" onclick="previousStep()">Back</button>
+                    <button class="btn btn-primary" onclick="nextStep()">Continue</button>
+                </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="step" data-step="3">
+                <div class="step-content">
+                    <div class="step-icon">🔒</div>
+                    <h2>Secure & Private</h2>
+                    <p>Your privacy matters. We use industry-leading security to protect your data and keep you safe.</p>
+                </div>
+                <div class="step-navigation">
+                    <button class="btn btn-secondary" onclick="previousStep()">Back</button>
+                    <button class="btn btn-primary" onclick="nextStep()">Continue</button>
+                </div>
+            </div>
+
+            <!-- Step 4 -->
+            <div class="step" data-step="4">
+                <div class="step-content">
+                    <div class="step-icon">🎉</div>
+                    <h2>You're All Set!</h2>
+                    <p>Ready to dive in? Start exploring MyVyu and make the most of your journey.</p>
+                </div>
+                <div class="step-navigation">
+                    <button class="btn btn-secondary" onclick="previousStep()">Back</button>
+                    <button class="btn btn-primary" onclick="completeOnboarding()">Let's Go!</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skip Button -->
+        <button class="skip-btn" onclick="skipOnboarding()">Skip</button>
+    </div>
+
+    <!-- Main App (Hidden initially) -->
+    <div id="main-app" class="main-app hidden">
+        <div class="app-content">
+            <h1>Welcome to MyVyu!</h1>
+            <p>Your onboarding is complete.</p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
+
